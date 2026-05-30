@@ -1,0 +1,9 @@
+[package]
+name = "ansi-strip"
+version = "0.1.0"
+edition = "2021"
+authors = ["Noah Hayes"]
+description = "Strip ANSI escape sequences from log files and count them."
+license = "MIT"
+
+[dependencies]
